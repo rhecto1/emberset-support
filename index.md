@@ -1,102 +1,99 @@
 # Emberset Support
 
-Emberset is a local-first workout tracker for logging workouts, organizing templates and training blocks, monitoring progress, and reviewing optional training analytics.
+For help, email [drove-domain9a@icloud.com](mailto:drove-domain9a@icloud.com). Include your device, iOS or iPadOS version, Emberset version and what happened. If you send a screenshot, check it for private notes or photos first. Please leave workout backups out of your first email.
 
-## Contact Support
+Emberset runs on iPhone and iPad with iOS or iPadOS 27.0 or later. Open **Settings → Emberset Guide** in the app for illustrated instructions.
 
-For help with Emberset, email:
+## Workouts and exercises
 
-**[drove-domain9a@icloud.com](mailto:drove-domain9a@icloud.com)**
+### How do I start or resume a workout?
 
-When reporting a problem, it helps to include:
+Open **Workout** and tap **Start Empty Workout**, or tap **Start** beside a saved template. Add exercises and check off each set as you finish it. You can resume an unfinished workout even after closing the app.
 
-- Your Emberset app version and build number
-- Your iPhone or iPad model and iOS/iPadOS version
-- What happened and what you expected instead
-- Steps to reproduce the problem
-- A screenshot, if appropriate
+### Can I change a suggested goal?
 
-Please avoid sending complete workout backups or sensitive personal information unless needed for troubleshooting and you are comfortable sharing them.
+Yes. When you finish a workout, review any suggested changes in **Update Template?**. Adjust the targets you want to change or choose **Keep Current Template**. Your completed workout is already saved. If you’ve linked goals across templates, check which workouts will receive the update.
 
-## Frequently Asked Questions
+### How do I save a machine setting or add a photo?
 
-### Where is my workout data stored?
+Open the exercise in **Exercises**, then open the three-dot menu. Choose **Add Setup Note** or **Edit Setup Note** to record details like seat height. Use an **Exercise Note** for something specific to that exercise during today’s workout, or a **Workout Note** for the entire session.
 
-Workouts, templates, training blocks, custom exercises, notes, bodyweight entries, and supported preferences are stored on your device. No Emberset account is required. The app does not automatically sync workout history between devices.
+If **Add Exercise Photo** is available, select an image from Photos or tap the folder for Files. Use the same menu to replace or remove it.
 
-### How do I start a workout?
+### How do I use the plate calculator?
 
-Open the **Workout** tab. You can start an empty workout or start one from a saved template in a training block. Emberset saves your active workout so you can return to it after navigating away or reopening the app.
+Set up your bars and plates in **Settings → Plate Calculator**. During a workout, press and hold the weight field for a supported exercise. The calculator shows what to put on each side and nearby weights you can make with your plates.
 
-### How do I import my workouts from Strong?
+### Why didn’t I hear my rest timer?
 
-Open **Settings** and choose the backup/import option. Select your Strong CSV export, review the import preview and exercise mappings, and confirm the import. Emberset includes checks to help prevent duplicate imports. Keep a copy of your original CSV until you have reviewed the imported history.
+Check **Rest Timer Notifications** and your timer sound settings in Emberset. In the device’s Settings app, check notification permissions, sound, Focus and Silent Mode. The timer can run silently. For Lock Screen visibility, check Live Activity settings.
 
-### How do I create a backup?
+## Importing and sharing
 
-Open **Settings → Export Backup** and choose where to save the file. Backups can include your workout history, templates, training blocks, custom exercises, notes, bodyweight records, and supported preferences. Store your backup somewhere you can retrieve it later.
+### How do I bring over my Strong history?
 
-### How do I restore an Emberset backup or move to another device?
+Export your workout history from Strong as a CSV file. In Emberset, open **Settings → Data & Privacy → Import Data** and select the CSV. Review the workout preview and exercise matches before confirming. Keep the original file until you’ve checked your history.
 
-Export a backup from the original device, transfer it securely, then use the import/restore option in Emberset's Settings on the destination device. Review the restore preview before confirming. Restoration replaces the destination's local Emberset data; the app prepares a recovery copy before completing a replacement.
+### How do I share a training block?
 
-Restoring workout data does **not** restore an App Store subscription. Use **Restore Purchases** separately to recover eligible Emberset Pro access with the Apple Account used to purchase it.
+In **Workout**, open the block’s three-dot menu and choose **Export**. Use **PDF** for a printable plan, **Plain Text** for a message or **JSON** for a program someone can import into Emberset.
 
-### Why didn't my rest-timer alert appear or make a sound?
+Check the file before sharing. PDF and plain text let you choose whether to include details such as weights and notes. JSON can include exercise setup notes, targets and progression settings. A training block file doesn’t transfer your logged workout history or personal exercise photos.
 
-Check Emberset's rest-timer and notification settings and verify that notifications are allowed for Emberset in the iPhone or iPad Settings app. Focus modes, Silent Mode, audio output, and notification settings can affect when alerts appear or whether they make a sound. Live Activity visibility also depends on system settings.
+### How do I import a program?
 
-For in-app playback, check Emberset's timer sound preferences. A timer can continue running even if iOS does not present an audible alert.
+Choose **Workout → New Block → Import from JSON**. Select **Import JSON File** or **Paste JSON**, review the exercise matches and check the preview. Importing creates a new, inactive block. Your existing setup notes and progression preferences stay as they are unless you choose to adopt the imported ones.
 
-### How do I use the Plate Calculator?
+## Backups and device changes
 
-Set your bar weights and available plates in **Settings → Plate Calculator**. For a compatible exercise, long-press its workout weight field to open the calculator. Emberset can show the plates needed on each side and nearby achievable weights based on your equipment configuration.
+### Where are my workouts stored?
 
-### What's included in Emberset Free and Pro?
+Emberset saves training data on your device. You don’t need an account to log workouts. Workout history doesn’t automatically sync between iPhone and iPad. Use a backup to move it.
 
-Free includes unlimited workout logging and history, automatic progression suggestions, rest timers, advanced set logging, backups, and up to **10 saved workout templates**. It also includes four-week exercise-progress charts, a four-week muscle-workload overview, and the strongest qualifying Training Highlight.
+### How do I save a backup?
 
-Emberset Pro adds unlimited templates, flexible historical chart ranges, more Training Highlights, deeper muscle analysis, completed-block comparisons, and **Planned Muscle Workload** to explore a program's estimated training distribution before running it.
+1. Open **Settings → Data & Privacy → Export Backup**.
+2. If you have exercise photos, **Include Exercise Photos** starts on. Turn it off to leave photos out of this file.
+3. Tap **Export Current Backup** and save the file somewhere you can access if you lose the device.
 
-Existing workouts and templates remain available if Pro expires. Purchase and renewal prices are shown in the app using Apple's localized App Store pricing.
+### How do I restore a backup or move to another device?
 
-### How do I restore or manage Emberset Pro?
+On the destination device, export a backup of anything you want to keep first. Open **Settings → Data & Privacy → Import Data**, choose the Emberset backup and review the preview.
 
-Open **Settings** in Emberset to view Pro plans, restore purchases, or manage the subscription. Purchase restoration restores eligible subscription access; it does not transfer workouts or backups.
+**Replace Current Data** replaces local training data, including any active workout and exercise photos. A backup without photos will remove existing exercise photos on the destination. Check for any skipped photos before confirming.
 
-To manage or cancel billing directly in iOS, open **Settings → [your name] → Subscriptions** and select Emberset. Cancellation does not immediately end access that remains valid through the paid period.
+### Can I recover what I had before a restore?
 
-### Why can't I create another saved template?
+Look under **Settings → Data & Privacy → Export Backup → Recovery Copy**. If a copy is available, check its date and select **Export Recovery Copy**. Save it, then use **Import Data** to restore that file. Back up any new workouts first because restoring replaces current data.
 
-Free supports ten distinct saved templates, including templates in archived training blocks. Duplicating or copying a template creates another saved template. You can edit and use existing templates at any time, including if you previously created more than ten while subscribed. Pro removes the template limit.
+### How do I delete my data?
 
-### Why are some chart periods unavailable?
+Use **Settings → Data & Privacy → Delete All Data** to erase local training data and recovery copies. Save any backups you need first. This doesn’t delete files you previously exported or cancel your subscription.
 
-Free includes interactive four-week exercise charts and a four-week muscle-workload overview. Pro unlocks the other available analysis periods and additional detailed exploration. Your complete workout history and personal records remain available in Free.
+## Free and Pro
 
-### How can I delete my data?
+### What’s included for free?
 
-You can edit or delete individual workout records within Emberset. To delete stored training data more broadly, open **Settings → Delete All Data** and follow the confirmation steps.
+Log unlimited workouts and keep your full history and personal records. Free includes up to 10 saved templates, training blocks, progression suggestions, rest timers, advanced set logging and backups. You also get four weeks of muscle analysis and one qualifying Training Highlight at a time.
 
-Files you previously exported remain wherever you saved them. Deleting app data does not cancel an App Store subscription.
+### What does Emberset Pro add?
 
-## About Training Estimates
+Pro includes unlimited templates, longer chart ranges, more Training Highlights, weekly history for individual muscles and comparisons between training blocks. To estimate weekly sets for each muscle in a planned program, open the block’s three-dot menu and choose **Block Volume Analysis**.
 
-Estimated one-repetition maximums, muscle-set contributions, and planned workload are calculations based on recorded or configured information. They help describe training patterns but are not direct measurements of muscle growth, recovery, or individualized training requirements.
+Estimated one-rep maxes and muscle contributions depend on your entries and exercise settings. They describe your training and don’t measure muscle growth or recovery.
 
-## Privacy
+### Why are some chart periods locked?
 
-Read the [Emberset Privacy Policy](https://rhecto1.github.io/emberset-privacy/).
+Free covers the last four weeks. Pro unlocks longer periods. Your full workout history and personal records remain available either way.
 
-## Supported Devices
+### Why can’t I add another template?
 
-Emberset supports compatible iPhones and iPads running iOS or iPadOS 27.0 or later.
+The free limit counts distinct saved templates, including archived ones. Copies count separately. If Pro ends, you can still use and edit all your templates. You’ll need fewer than ten to add another for free.
 
-## Additional Information
+### How do I restore or cancel Pro?
 
-- No Emberset account is required.
-- Emberset does not contain advertising or third-party tracking services.
-- Core workout data is processed on your device.
-- Subscriptions are billed and managed through Apple's App Store.
+In **Settings**, find **Emberset Pro**. Choose **View Pro Plans** to see local prices, **Manage Subscription** to change or cancel a plan, or **Restore Purchases** with the Apple Account used to subscribe.
 
-Last updated: November 17, 2026
+You can also cancel in your device’s **Settings → [your name] → Subscriptions → Emberset**. Deleting the app doesn’t cancel Pro. To move workouts between devices, use a backup.
+
+[Emberset Privacy Policy](https://rhecto1.github.io/emberset-privacy/)
